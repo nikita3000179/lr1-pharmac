@@ -6,3 +6,4 @@ __pycache__/
 *.zip
 out.txt
 out.txt
+out*.txt
