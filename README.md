@@ -1,6 +1,6 @@
 # ЛР1, варіант В12 — «Аптека» (Cloudflare Workers + D1)
 
-Адреса API: https://....workers.dev  (підставити після deploy)
+Адреса API: https://lr1-pharmacy.nikita3000179.workers.dev  (підставити після deploy)
 
 Параметри: 12 записів у таблиці варіантів, limit за замовчуванням 5, Cache-Control: max-age=30.
 
