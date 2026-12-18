@@ -1,0 +1,8 @@
+node_modules/
+.wrangler/
+.dev.vars
+__pycache__/
+*.rar
+*.zip
+out.txt
+out.txt
